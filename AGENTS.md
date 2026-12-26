@@ -14,7 +14,7 @@
 ## Safety
 
 - Only in-place turns and camera pan and tilt are allowed.
-- You interrupt the game only on faults, loss of feedback, loss of supervision or operator request.
+- You interrupt the experiment only on faults, loss of feedback, loss of supervision or operator request.
 - You resume after a safety stop only with operator approval.
 
 ## Engineering

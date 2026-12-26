@@ -2,7 +2,7 @@
 <package format="3">
   <name>suit_up</name>
   <version>0.1.0</version>
-  <description>Single-package workspace for the Suit Up room-mapping game.</description>
+  <description>Single-package workspace for the Suit Up room-mapping experiment.</description>
   <maintainer email="operator@example.invalid">Suit Up operator</maintainer>
   <license>TODO: License declaration</license>
   <buildtool_depend>ament_cmake</buildtool_depend>
