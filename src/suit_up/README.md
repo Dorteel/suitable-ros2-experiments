@@ -18,4 +18,4 @@ colcon test-result --verbose
 
 - Update `submission/room.ply` in metres, Z up, in one frame. Preserve the binary layout and update the vertex count.
 - Link nodes in `submission/knowledge.ttl` to stable integer `segment_id` values via `suit:segmentId`. A node may reference multiple segments.
-- At each checkpoint, have a node close both files and create or touch `submission/ready`.
+- After each meaningful update, a node closes both files and creates or touches `submission/ready` last. Keep the pair stable for at least two seconds so the dashboard can capture it.
